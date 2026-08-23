@@ -1,0 +1,41 @@
+ACME FINANCIAL SERVICES — NEW JOINER HANDBOOK
+
+WELCOME
+Welcome to Acme Financial Services. This handbook covers your first 30 days. Your primary contact for anything unclear is your Line Manager, supported by the People Team (people-team@acme-fs.example).
+
+YOUR FIRST DAY
+Arrive at reception by 9:00 AM with photo ID. Reception issues your building access pass. Your Line Manager or a designated Buddy will meet you and walk you through the floor plan, fire exits, and kitchen facilities. You will receive your laptop from the IT Service Desk on Day 1, pre-installed with the standard software image.
+
+IT SETUP
+The IT Service Desk owns laptop provisioning, account creation, and access requests. Raise all IT requests through the ServiceHub portal. Your network account and email are created automatically before you join, but the following require a request in ServiceHub:
+- VPN access: requires Line Manager approval, usually granted within 1 business day.
+- Development tools (IDE licences, GitHub access): requires approval from the Engineering Enablement team.
+- Finance systems (Ledger360): requires approval from the Finance Systems Owner and completion of the Finance Data training module.
+Multi-factor authentication (MFA) must be set up on Day 1 using the Authenticator app. If you are locked out of any account, call the IT Service Desk on extension 4400.
+
+MANDATORY TRAINING
+All new joiners must complete the following modules in LearnHub within 14 days:
+1. Code of Conduct
+2. Anti-Money Laundering (AML) Essentials
+3. Information Security Basics
+4. Health and Safety
+The Compliance Team monitors completion. Failure to complete within 14 days triggers an escalation to your Line Manager.
+
+TEAMS AND WHO TO CONTACT
+- IT Service Desk: laptops, accounts, access, MFA. ServiceHub portal or ext 4400.
+- People Team: contracts, payroll, benefits, leave questions.
+- Compliance Team: training queries, conduct questions, gifts and entertainment policy.
+- Facilities: desk bookings, building passes, parking.
+- Engineering Enablement: developer tooling, GitHub, CI/CD access.
+
+LEAVE AND WORKING HOURS
+Standard working hours are 9:00 to 17:30, Monday to Friday, with hybrid working: at least 2 days per week in the office. Annual leave entitlement is 25 days plus public holidays. Book leave in the PeoplePortal system; your Line Manager approves it. Sick leave: notify your Line Manager before 9:30 AM and log it in PeoplePortal.
+
+PAYROLL AND EXPENSES
+Payroll runs on the 25th of each month. Submit expenses in the Expensify system by the 15th to be reimbursed in the same month. Expenses require Line Manager approval and receipts for anything over 25 pounds. The Finance Team owns the expenses policy.
+
+PROBATION
+Your probation period is 6 months with reviews at month 1, 3, and 6, conducted by your Line Manager. Objectives are recorded in PeoplePortal.
+
+SECURITY AND CONDUCT
+Never share your password or MFA codes with anyone, including IT. Lock your screen when away from your desk. Visitors must be signed in at reception and escorted at all times. Report security incidents to the Information Security team immediately via ServiceHub, marked Priority 1.

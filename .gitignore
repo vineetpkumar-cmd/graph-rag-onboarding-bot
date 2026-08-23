@@ -1,0 +1,12 @@
+# Secrets — never commit
+.env
+
+# Virtual environment — too big, unnecessary
+venv/
+
+# Mac clutter
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
